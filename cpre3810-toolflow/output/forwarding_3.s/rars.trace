@@ -1,0 +1,15 @@
+[inst #1] addi x1,x0,30
+Register Write to Reg: 0x01 Val: 0x0000001E
+[inst #2] addi x2,x0,12
+Register Write to Reg: 0x02 Val: 0x0000000C
+[inst #3] add x3,x1,x2
+Register Write to Reg: 0x03 Val: 0x0000002A
+[inst #4] auipc x10,64528
+Register Write to Reg: 0x0A Val: 0x1001000C
+[inst #5] addi x10,x10,-12
+Register Write to Reg: 0x0A Val: 0x10010000
+[inst #6] sw x3,0(x10)
+Memory Write to Addr: 0x10010000 Val: 0x0000002A
+[inst #7] wfi 
+
+Program terminated by dropping off the bottom.

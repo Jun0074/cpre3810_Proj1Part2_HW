@@ -1,0 +1,11 @@
+[inst #1] auipc x4,0
+Register Write to Reg: 0x04 Val: 0x00400000
+[inst #2] addi x4,x4,16
+Register Write to Reg: 0x04 Val: 0x00400010
+[inst #3] jalr x1,x4,0
+Register Write to Reg: 0x01 Val: 0x0040000C
+[inst #4] addi x6,x0,2
+Register Write to Reg: 0x06 Val: 0x00000002
+[inst #5] wfi 
+
+Program terminated by dropping off the bottom.
